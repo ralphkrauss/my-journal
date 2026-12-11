@@ -1,7 +1,7 @@
 # Use instead of compose.yaml: docker compose -f deploy/compose.tailscale.yaml up -d --build
 services:
   tailscale:
-    image: tailscale/tailscale:v1.102.4@sha256:2667499ed87ae29218f292556ba062918402dd5e92e93637af14867e4df12dd3
+    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
     hostname: ${JOURNAL_HOSTNAME:-journal}
     environment:
       TS_AUTHKEY: ${TS_AUTHKEY:-}
