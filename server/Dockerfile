@@ -1,6 +1,6 @@
 # Base images are pinned to immutable multi-platform index digests; the tag records the reviewed version.
 # mcr.microsoft.com/dotnet/sdk:10.0.401
-FROM mcr.microsoft.com/dotnet/sdk:10.0.401@sha256:35d40304542c8689331f8cab17c65926cdf48fe711e289321d71924b230a7d29 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0.101@sha256:6a14ece77c00a311b43289dd63ba7ae5aec70242374648fb9c32e629a1434f7d AS build
 # The release workflow passes the tag's version; GET /v1/server reports it.
 ARG JOURNAL_VERSION=0.0.0-dev
 WORKDIR /src
